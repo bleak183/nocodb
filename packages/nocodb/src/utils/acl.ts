@@ -254,12 +254,6 @@ const rolePermissions:
       recordAuditList: true,
 
       userInvite: true,
-
-      // MCP CRUD
-      mcpList: true,
-      mcpCreate: true,
-      mcpUpdate: true,
-      mcpDelete: true,
     },
   },
   [ProjectRoles.COMMENTER]: {
@@ -321,6 +315,11 @@ const rolePermissions:
   [ProjectRoles.CREATOR]: {
     exclude: {
       baseDelete: true,
+      // MCP tokens are restricted to Owner only for security
+      mcpList: true,
+      mcpCreate: true,
+      mcpUpdate: true,
+      mcpDelete: true,
     },
   },
   [ProjectRoles.OWNER]: {

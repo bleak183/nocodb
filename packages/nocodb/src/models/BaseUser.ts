@@ -197,7 +197,9 @@ export default class BaseUser {
     {
       base_id,
       mode = 'full',
-      strict_in_record = false,
+      // Changed default from false to true to only show users who are members of this base
+      // This prevents exposing all NocoDB instance users to every base
+      strict_in_record = true,
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
       include_ws_deleted = true,
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
